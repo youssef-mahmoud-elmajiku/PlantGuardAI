@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+supabase
+pydantic
+pydantic-settings
+tensorflow
+numpy
+pillow
